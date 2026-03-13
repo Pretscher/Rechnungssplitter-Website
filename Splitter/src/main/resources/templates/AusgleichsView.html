@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ausgleichszahlungen</title>
+    <link href="../static/css/bootstrap.min.css" th:href="@{/static/css/bootstrap.min.css}" rel="stylesheet">
+    <script src="../static/js/bootstrap.min.js" th:src="@{/static/js/bootstrap.min.js}" defer></script>
+    <link rel="stylesheet" href="/static/css/style.css" th:href="@{/static/css/style.css}">
+</head>
+
+<body>
+  <a id="HomeBtn" href="/">
+    <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 24 24">
+      <path fill="#EAB702" d="M6 21q-.825 0-1.413-.588T4 19v-9q0-.475.213-.9t.587-.7l6-4.5q.275-.2.575-.3T12 3.5q.325 0 .625.1t.575.3l6 4.5q.375.275.588.7T20 10v9q0 .825-.588 1.413T18 21h-4v-7h-4v7H6Z" />
+    </svg>
+  </a>
+  <svg id="Logo" height="42" viewBox="0 0 33 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.7372 44C12.8973 44 9.62218 43.35 6.9117 42.0499C4.20123 40.7091 1.89733 38.8809 0 36.5651L4.20123 33.3961C5.87269 35.3869 7.72485 36.9104 9.7577 37.9668C11.7906 38.9825 14.1848 39.4903 16.9405 39.4903C20.3285 39.4903 22.9035 38.759 24.6653 37.2964C26.4723 35.8338 27.3758 33.8837 27.3758 31.446C27.3758 29.4146 26.6982 27.8504 25.3429 26.7535C23.9877 25.6565 22.8583 24.9591 19.7413 24.309L20.8932 19.4946C25.5462 20.429 27.8049 21.675 29.883 23.5845C31.961 25.494 33 28.0332 33 31.2022C33 33.1524 32.616 34.9197 31.8481 36.5042C31.1253 38.0886 30.0637 39.4294 28.6632 40.5263C27.2628 41.6233 25.5462 42.4765 23.5133 43.0859C21.5257 43.6953 19.2669 44 16.7372 44Z" fill="#EAB702" />
+    <path d="M13.2161 22.9547C8.87931 22.0609 7.11499 21.1062 4.81109 19.3186C2.55236 17.4903 1.423 14.9307 1.423 11.6399C1.423 9.77101 1.80698 8.10526 2.57495 6.64266C3.34292 5.18006 4.40452 3.96122 5.75975 2.98615C7.16016 2.01108 8.80903 1.27978 10.7064 0.792244C12.6489 0.264081 14.7721 0 17.076 0C20.6448 0 23.694 0.589104 26.2238 1.76731C28.7988 2.94552 30.9671 4.67221 32.729 6.94737L28.46 9.75069C27.1499 8.12558 25.5688 6.8458 23.7166 5.91136C21.8645 4.97692 19.5606 4.50969 16.8049 4.50969C13.7782 4.50969 11.384 5.0988 9.62218 6.27701C7.90554 7.41459 7.04723 9.14127 7.04723 11.4571C7.04723 13.4885 7.77002 15.0323 9.21561 16.0886C10.7064 17.1043 11.3865 17.5309 14.368 18.1403L13.2161 22.9547Z" fill="#EAB702" />
+    <path d="M20.2432 18.1403V16.6348L21.749 17.5377L20.2432 18.1403Z" fill="#EAB702" />
+    <path d="M14.7219 17.0863L14.1477 16.0886H15.3541L14.7219 17.0863Z" fill="#EAB702" />
+    <path d="M17.2316 18.892V17.9891L18.2355 18.4405L17.2316 18.892Z" fill="#EAB702" />
+    <path d="M15.2238 20.2462L15.7258 20.6976H17.2316V19.7948L16.2277 20.2462H15.2238Z" fill="#EAB702" />
+    <path d="M17.7335 22.0519L18.2355 22.9547L19.2393 22.5033L17.7335 22.0519Z" fill="#EAB702" />
+    <path d="M13.2161 24.309L12.7141 24.7604L13.2161 25.2118V24.309Z" fill="#EAB702" />
+    <path d="M16.2277 24.7604L15.7258 25.6633H17.7335L16.2277 24.7604Z" fill="#EAB702" />
+    <path d="M14.7219 22.9547L14.8522 23.8576L16.2277 23.4062L14.7219 22.9547Z" fill="#EAB702" />
+    <path d="M18.2355 21.1491L18.7374 21.6005L19.7413 21.1491L18.7374 20.6976L18.2355 21.1491Z" fill="#EAB702" />
+  </svg>
+  <h1 class="mb-3">Ausgleichszahlungen</h1>
+
+  <div class="container-sm" style="width: 60ch;">
+      <div th:each="ausgleich : ${ausgleichsZahlungen}" style="border: 2px solid var(--yellow); border-radius: 8px;"
+          class="mb-4 p-3 flex-row d-flex gap-5 align-items-center justify-content-between">
+          <div>
+              <p class="mb-0"><span style="display: inline-block; width: 3ch;">Von</span>&nbsp; &nbsp;
+                <span th:text="${ausgleich.getGlaeubiger()}">Paul</span></p>
+              <p class="mb-0"><span style="display: inline-block; width: 3ch;">An</span>&nbsp; &nbsp;
+                <span th:text="${ausgleich.getFirstSchuldner()}">Kevin</span></p>
+          </div>
+          <p th:text="${ausgleich.getValue()}" class="mb-0" style="font-weight: bold;">23.08€</p>
+      </div>
+  </div>
+</body>
+
+</html>

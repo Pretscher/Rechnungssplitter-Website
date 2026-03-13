@@ -1,0 +1,37 @@
+@startuml
+  class Gruppe <<AggregateRoot>> {
+    ~ UUID gruppenID
+    ~ String gruppenname
+    -boolean isOpenForPersonen
+    -boolean isOpenForTransactions
+    -Set<Integer> personen
+    -Set<Ausgabe> ausgaben
+    +void addMember(int memberId)
+    +void addAllMember(Set<Integer> memberIds)
+    +Set<Integer> getPersonen()
+    +Set<Ausgabe> getAusgaben()
+    +void addAusgabe(AusgabenFormular ausgabenFormular)
+    +List<Ausgabe> schliesseGruppeUndGleicheAus()
+    -List<Ausgabe> gleicheAus()
+    -void schliesseGruppe()
+  }
+
+  class Ausgabe <<Aggregate>> {
+    -UUID ausgabenId
+    -int senderId
+    -int empfaengerId
+    -Money value
+    +int getSenderId()
+    +int getEmpfaengerId()
+    +Money getValue()
+  }
+
+  class Person <<AggregateRoot>> {
+    -String name
+    -int id
+    +String name()
+    +int id()
+  }
+
+  Gruppe o-- Ausgabe
+@enduml

@@ -1,0 +1,13 @@
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/appservice/AusgabenFormular.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/appservice/ZahlungsFormular.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/annotations/AggregateRoot.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/SplitterApplication.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/group/Relation.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/group/Zahlung.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/group/Group.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/group/Group$Relation.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/person/Person.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/member/Member.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/gruppe/Gruppe.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/gruppe/Ausgabe.class
+/Users/paulwarta/Desktop/projekt_gruppe_32/Splitter/build/classes/java/main/de/propra/splitter/domain/model/gruppe/MinimizationAlgorithm.class

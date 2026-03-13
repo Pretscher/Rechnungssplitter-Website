@@ -1,0 +1,222 @@
+:root {
+    --yellow: #EAB702;
+    --yellow-higlight: #fcce27;
+    --yellow-opacity: #eab80266;
+}
+
+*:focus-visible {
+    outline: none; 
+}
+
+.form-control:focus, .form-select:focus, a:focus, .btn-primary:focus {
+    border: 1px solid var(--yellow);
+    box-shadow: 0 0 0 .25rem var(--yellow-opacity);
+}
+
+html {
+    min-height: 100vh;
+    min-width: 100vw;
+    background-color: rgba(0, 0, 0, 0.0156862745);
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-width: 100vw;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 2em 1em;
+}
+
+main {
+    min-height: 100%;
+    min-width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.btn-primary {
+    background-color: var(--yellow);
+    border: none;
+    color: black;
+    margin: 2em auto;
+}
+
+.btn-primary:hover {
+    background-color: var(--yellow-higlight);
+    color: black;
+}
+
+.btn-primary:focus {
+    background-color: var(--yellow-higlight);
+    color: black;
+}
+
+@media (prefers-color-scheme: dark) {
+    .btn-primary {
+        background-color: var(--yellow);
+        color: black;
+    }
+}
+
+.ausgabe {
+    color: black;
+    text-decoration: none;
+    max-width: 540px;
+}
+
+.ausgabe>div {
+    border: 2px solid var(--yellow);
+    border-radius: 12px;
+    padding: 1em 0.5em;
+}
+
+.ausgabe .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+    margin-bottom: 0.5rem;
+}
+
+.ausgabe .top h2,
+.ausgabe .top p {
+    margin: 0;
+}
+
+.ausgabe .seperator {
+    height: 2px;
+    width: 100%;
+    background-color: var(--yellow);
+    margin-bottom: 0.5rem;
+}
+
+.ausgabe .aufteilung {
+    width: calc(100% - 1em);
+    margin: auto;
+}
+
+.ausgabe .aufteilung th,
+.ausgabe .aufteilung td {
+    vertical-align: top;
+}
+
+.ausgabe .aufteilung th {
+    width: 50%;
+}
+
+.ausgabe .aufteilung ul {
+    padding-left: 1em;
+    list-style: none;
+}
+
+#add {
+    position: absolute;
+    bottom: 42px;
+    border-radius: 8px;
+    width: fit-content;
+    text-align: center;
+}
+
+#HomeBtn {
+    position: absolute;
+    left: 2em;
+    top: 2em;
+}
+
+#Logo {
+    position: absolute;
+    top: 2em;
+    right: 2em;
+}
+
+#MembersBtn {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+}
+
+form {
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: fit-content;
+    width: fit-content;
+    border-radius: 12px;
+}
+
+form div {
+    width: 100%;
+}
+
+form div label {
+    opacity: 0.65;
+    font-size: .8rem;
+}
+
+form div:nth-child(6) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 1.25rem;
+    height: 8.8em;
+}
+
+form #BezahltFuer {
+    font-size: inherit;
+    height: 7em;
+}
+
+form button.btn {
+    margin: 0 auto;
+}
+
+.myContainer {
+    width: 100%;
+    max-width: 570px;
+}
+
+.gruppe {
+    border: 2px solid #EAB702;
+    border-radius: 12px;
+    color: black;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 0.5em;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.0784313725);
+    gap: 10%;
+    margin-bottom: 2em;
+    cursor: pointer;
+}
+
+.gruppe>div>div {
+    height: 2px;
+    width: 110%;
+    background-color: #EAB702;
+}
+
+.gruppe p {
+    margin: 0.5rem 0;
+    max-width: 200px;
+}
+
+.gruppe svg {
+    fill: #EAB702;
+    height: 42px;
+}
+
+@media screen and (max-width: 300px) {
+    .gruppe svg {
+        display: none;
+    }
+}

@@ -1,0 +1,12 @@
+version: "3.1"
+services:
+  splitterdb:
+    image: postgres:15-alpine
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./data/kunden:/var/lib/postgresql/data
+    environment:
+      - "POSTGRES_DB=SplitterDb"
+      - "POSTGRES_USER=SplitterMegaTeam"
+      - "POSTGRES_PASSWORD=JensWasHere"
